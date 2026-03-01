@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Bites</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            background-color: #f4a261;
+            padding: 20px;
+        }
+
+        #header-img {
+            width: 150px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        nav {
+            margin: 15px 0;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #264653;
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        article {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        article img {
+            width: 100%;
+            max-width: 300px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        form label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        form input[type="radio"],
+        form input[type="checkbox"] {
+            margin-right: 5px;
+        }
+
+        form label.inline-label {
+            display: inline-block;
+            margin-right: 15px;
+        }
+
+        p.section-title {
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        form input[type="number"] {
+            width: 60px;
+        }
+
+        form input[type="submit"] {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #2a9d8f;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #e9c46a;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img id="header-img" src="https://scontent.fbom12-2.fna.fbcdn.net/v/t39.30808-6/300694234_376727467983902_6997714219533327203_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=D0KaqciA2o8Q7kNvwElVUVt&_nc_oc=AdnhXz61MSnBt5sEUsF8eWz8OjjYUns01lGBoSAg8u_pZhJLkTTrwk8rr8V2d0SxnOY&_nc_zt=23&_nc_ht=scontent.fbom12-2.fna&_nc_gid=DaeqQzlKohS54QJ_Rzp1iw&_nc_ss=8&oh=00_Afshi_3UWqX2Y9XRmW1pMLxSTD52jXL__ErCoMU5XqgIog&oe=69AA2EDC" alt="Restaurant Logo">
+        <h1>Delicious Bites</h1>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#order-form">Place Your Order</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="menu">
+            <h2>Menu</h2>
+
+            <article>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cheeseburger.jpg/1280px-Cheeseburger.jpg" alt="Cheese Burger">
+                <h3>Cheese Burger</h3>
+                <p>A juicy beef patty with melted cheese, lettuce, and tomato. <i>$8.99</i></p>
+            </article>
+
+            <article>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW1HwPnysrEiK5nMcxU674AUXAKrT6-WaGsQ&s/300x200" alt="Veggie Pizza">
+                <h3>Veggie Pizza</h3>
+                <p>Loaded with fresh vegetables and mozzarella cheese. <i>$12.50</i></p>
+            </article>
+
+            <article>
+                <img src="https://cookilicious.com/wp-content/uploads/2025/01/Brownie-Milkshake-Recipe-20-scaled.jpg" alt="Chocolate Milkshake">
+                <h3>Chocolate Milkshake</h3>
+                <p>Rich chocolate milkshake topped with whipped cream. <i>$4.75</i></p>
+            </article>
+        </section>
+
+        <section id="order-form">
+            <h2>Place Your Order</h2>
+            <form>
+                <label for="burger-qty">Cheese Burger Quantity:</label>
+                <input type="number" id="burger-qty" name="burger-qty" min="0" value="0">
+
+                <label for="pizza-qty">Veggie Pizza Quantity:</label>
+                <input type="number" id="pizza-qty" name="pizza-qty" min="0" value="0">
+
+                <label for="shake-qty">Chocolate Milkshake Quantity:</label>
+                <input type="number" id="shake-qty" name="shake-qty" min="0" value="0">
+
+                <p class="section-title">Choose a side:</p>
+                <label class="inline-label"><input type="radio" id="fries" name="side" value="Fries">Fries</label>
+                <label class="inline-label"><input type="radio" id="salad" name="side" value="Salad">Salad</label>
+                <label class="inline-label"><input type="radio" id="no-side" name="side" value="No Side">No Side</label>
+
+                <p class="section-title">Add-ons:</p>
+                <label class="inline-label"><input type="checkbox" id="extra-cheese" name="addon" value="Extra Cheese">Extra Cheese</label>
+                <label class="inline-label"><input type="checkbox" id="bacon" name="addon" value="Bacon">Bacon</label>
+                <label class="inline-label"><input type="checkbox" id="avocado" name="addon" value="Avocado">Avocado</label>
+
+                <label for="special-requests">Special Requests:</label>
+                <textarea id="special-requests" name="special-requests" rows="4" cols="50" placeholder="Add any special instructions here..."></textarea>
+
+                <input type="submit" value="Go To Checkout">
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with love by Kaos777</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>RSVP</title>
+  </head>
+  <body>
+    <form>
+      <h2>RSVP</h2>
+      <p>Come and make our special day more awesome!</p>
+      <br>
+
+      <!-- Name Inputs -->
+      First Name: <input type="text" name="first_name" minlength="4" maxlength="10" placeholder="First Name" required>
+      <br><br>
+      Last Name: <input type="text" name="last_name" minlength="4" maxlength="10" placeholder="Last Name" required>
+      <br><br>
+
+      <!-- Radio Buttons -->
+      Are you coming?<br>
+      <label><input type="radio" name="attendance" value="yes" required> Yes</label><br>
+      <label><input type="radio" name="attendance" value="no"> No</label><br>
+      <label><input type="radio" name="attendance" value="maybe"> Maybe</label>
+      <br><br>
+
+      <!-- Checkbox Inputs -->
+      Any dietary restrictions for main course?<br>
+      <label><input type="checkbox" name="diet[]" value="yes"> Yes</label><br>
+      <label><input type="checkbox" name="diet[]" value="no"> No</label><br>
+      <label><input type="checkbox" name="diet[]" value="maybe"> Maybe</label><br>
+      <label><input type="checkbox" name="diet[]" value="vegetarian"> Vegetarian</label><br>
+      <label><input type="checkbox" name="diet[]" value="none">  i dont see my trainer so i dont have any restrictions rn</label>
+      <br><br>
+
+      <!-- Submit Button -->
+      <input type="submit" value="Submit">
+    </form>
+  </body>
+</html>
